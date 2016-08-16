@@ -15,6 +15,9 @@ In short, the aim of Historian is as follows:
 3. To allow logs to be searchable and filterable
 4. To allow developers and maintenance staff to set alerts on a pattern
 
+## [Documentation](#)
+Click the link above to visit the documentation home page.
+
 ## Current Status
 
 At the moment, Historian is a work in progress and I am slowly working towards a stable alpha release.
