@@ -1,5 +1,3 @@
-# Documentation
-
 ## Project Structure
 Historian is broken up into a simple set of projects:
 - `Historian` - The Core Historian objects and some basic loggers
