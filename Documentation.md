@@ -8,6 +8,7 @@ Historian is broken up into a simple set of projects:
 - `Historian.Loggers.SqlLogger` - A SQL Server logger which uses the Entity Framework
 - `Historian.Remote` - Remote Logging, can be used in conjunction with an existing logging framework e.g. log4net
 - `Historian.Log4Net` - A log4net wrapper which makes use of `Historian.Remote` to send log messages to an instance of the Historian Api.
+- `Historian.Host` - This is a simple Console Application which uses OWIN to self host, both the Api and the Dashboard for testing purposes.
 
 ## Documentation
 - Getting Started
